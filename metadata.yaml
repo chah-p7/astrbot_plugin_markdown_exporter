@@ -1,0 +1,11 @@
+name: astrbot_plugin_markdown_exporter
+display_name: Markdown 文档生成器
+desc: 生成、保存、发送、列出和安全读取 Markdown 文档，支持 LLM 自主工具调用。
+short_desc: 生成与读取 Markdown 文档
+version: v1.3.0
+author: Sirin
+repo: "https://github.com/chah-p7/astrbot_plugin_markdown_exporter"
+astrbot_version: ">=4.23.1,<5"
+support_platforms:
+  - aiocqhttp
+  - qq_official
