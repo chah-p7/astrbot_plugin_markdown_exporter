@@ -1,0 +1,25 @@
+{
+  "output_dir": {
+    "description": "Markdown 文件保存与读取目录",
+    "type": "string",
+    "default": "",
+    "hint": "留空时使用 data/plugin_data/astrbot_plugin_markdown_exporter。只允许读取此目录中的 .md 文件。"
+  },
+  "max_tool_content_chars": {
+    "description": "自主创建工具允许的最大正文字符数",
+    "type": "int",
+    "default": 50000,
+    "hint": "正文过长会增加函数调用超时风险。"
+  },
+  "max_read_chars": {
+    "description": "单次读取 Markdown 的最大字符数",
+    "type": "int",
+    "default": 50000,
+    "hint": "超过后只读取开头部分，避免把超长文件一次塞进模型上下文。"
+  },
+  "max_list_items": {
+    "description": "文档列表最多显示数量",
+    "type": "int",
+    "default": 20
+  }
+}
